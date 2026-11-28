@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+  <title id="title">waneful technology stack</title>
+  <desc id="desc">Monochrome technology labels for Python, C, C++, JavaScript, Linux, Bash, Arduino, networking and reverse engineering.</desc>
+  <defs>
+    <style>
+      .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+      .tag{fill:#111;stroke:#555;stroke-width:1}
+      .txt{fill:#eee;font-size:17px;font-weight:600;letter-spacing:1px}
+      .small{fill:#888;font-size:12px;letter-spacing:3px}
+    </style>
+  </defs>
+  <rect width="1000" height="270" rx="12" fill="#080808" stroke="#383838"/>
+  <text x="34" y="48" class="mono small">TOOLKIT / TECHNOLOGIES</text>
+  <path d="M34 65H966" stroke="#333"/>
+  <g class="mono">
+    <rect class="tag" x="34" y="91" width="170" height="54" rx="6"/><text class="txt" x="119" y="124" text-anchor="middle">PYTHON</text>
+    <rect class="tag" x="220" y="91" width="130" height="54" rx="6"/><text class="txt" x="285" y="124" text-anchor="middle">C / C++</text>
+    <rect class="tag" x="366" y="91" width="190" height="54" rx="6"/><text class="txt" x="461" y="124" text-anchor="middle">JAVASCRIPT</text>
+    <rect class="tag" x="572" y="91" width="145" height="54" rx="6"/><text class="txt" x="644" y="124" text-anchor="middle">LINUX</text>
+    <rect class="tag" x="733" y="91" width="233" height="54" rx="6"/><text class="txt" x="849" y="124" text-anchor="middle">BASH</text>
+    <rect class="tag" x="34" y="164" width="190" height="54" rx="6"/><text class="txt" x="129" y="197" text-anchor="middle">ARDUINO</text>
+    <rect class="tag" x="240" y="164" width="220" height="54" rx="6"/><text class="txt" x="350" y="197" text-anchor="middle">NETWORKING</text>
+    <rect class="tag" x="476" y="164" width="490" height="54" rx="6"/><text class="txt" x="721" y="197" text-anchor="middle">REVERSE ENGINEERING</text>
+  </g>
+</svg>

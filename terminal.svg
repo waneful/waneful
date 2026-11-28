@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+  <title id="title">waneful terminal profile</title>
+  <desc id="desc">A monochrome terminal-style introduction and technology list.</desc>
+  <defs>
+    <style>
+      .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+      .muted{fill:#858585}
+      .white{fill:#f4f4f4}
+      .soft{fill:#c7c7c7}
+      .label{fill:#fff;font-weight:700}
+    </style>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="498" rx="13"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="500" fill="#080808"/>
+    <rect x="1" y="1" width="998" height="42" rx="13" fill="#171717"/>
+    <rect x="1" y="30" width="998" height="13" fill="#171717"/>
+    <rect x="1" y="42" width="998" height="1" fill="#343434"/>
+    <circle cx="23" cy="21" r="5" fill="#f2f2f2"/>
+    <circle cx="42" cy="21" r="5" fill="#8d8d8d"/>
+    <circle cx="61" cy="21" r="5" fill="#555"/>
+    <text x="500" y="25" text-anchor="middle" class="mono muted" font-size="13">waneful@kali: ~</text>
+
+    <g class="mono" font-size="16">
+      <text x="35" y="82" class="white"><tspan class="muted">waneful@kali</tspan><tspan fill="#777">:</tspan><tspan class="soft">~</tspan><tspan fill="#777">$ </tspan><tspan font-weight="700">whoami</tspan></text>
+      <text x="35" y="119" class="white" font-size="27" font-weight="700">waneful</text>
+      <text x="35" y="148" class="soft" font-size="14">Curious mind. Terminal workflow. Building and breaking things to understand how they work.</text>
+
+      <text x="35" y="202" class="white"><tspan class="muted">waneful@kali</tspan><tspan fill="#777">:</tspan><tspan class="soft">~</tspan><tspan fill="#777">$ </tspan><tspan font-weight="700">cat interests.txt</tspan></text>
+      <text x="35" y="239" class="label">01</text><text x="76" y="239" class="soft">Linux &amp; system internals</text>
+      <text x="35" y="271" class="label">02</text><text x="76" y="271" class="soft">Cybersecurity &amp; networking</text>
+      <text x="35" y="303" class="label">03</text><text x="76" y="303" class="soft">Reverse engineering</text>
+      <text x="35" y="335" class="label">04</text><text x="76" y="335" class="soft">Embedded systems &amp; Arduino</text>
+
+      <text x="535" y="202" class="white"><tspan class="muted">waneful@kali</tspan><tspan fill="#777">:</tspan><tspan class="soft">~</tspan><tspan fill="#777">$ </tspan><tspan font-weight="700">ls languages/</tspan></text>
+      <g class="soft" font-size="15">
+        <text x="535" y="239">Python</text><text x="535" y="271">C / C++</text>
+        <text x="535" y="303">JavaScript</text><text x="535" y="335">Bash</text>
+        <text x="535" y="367">Arduino</text><text x="535" y="399">Linux · Networking</text>
+        <text x="535" y="431">Reverse Engineering</text>
+      </g>
+      <path d="M35 457H965" stroke="#303030"/>
+      <text x="35" y="482" class="muted" font-size="13">STATUS: LEARNING / BUILDING / RESEARCHING</text>
+      <text x="965" y="482" text-anchor="end" class="white" font-size="13">█</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="999" height="499" rx="13" fill="none" stroke="#383838"/>
+</svg>

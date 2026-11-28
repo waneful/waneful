@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+  <title id="title">waneful — GitHub profile header</title>
+  <desc id="desc">Minimal black and white terminal-inspired banner.</desc>
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#181818"/>
+      <stop offset=".55" stop-color="#090909"/>
+      <stop offset="1" stop-color="#202020"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="250" rx="14" fill="url(#fade)"/>
+  <rect width="1000" height="250" rx="14" fill="url(#grid)"/>
+  <path d="M0 195H1000" stroke="#fff" stroke-opacity=".10"/>
+  <path d="M0 198H1000" stroke="url(#line)" stroke-width="1.5">
+    <animate attributeName="opacity" values=".25;.8;.25" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <g fill="#fff" opacity=".22" font-family="monospace" font-size="12">
+    <text x="35" y="38">0x77616e6566756c</text>
+    <text x="965" y="38" text-anchor="end">SESSION :: 001</text>
+    <text x="35" y="225">[ SYSTEM ONLINE ]</text>
+    <text x="965" y="225" text-anchor="end">KALI LINUX / UNIX-LIKE</text>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="500" y="112" fill="#fff" font-size="66" font-weight="800" letter-spacing="9" filter="url(#glow)">WANEFUL</text>
+    <text x="500" y="151" fill="#bdbdbd" font-size="15" letter-spacing="4">LINUX · SECURITY · SYSTEMS · CODE</text>
+  </g>
+  <g fill="#fff">
+    <circle cx="35" cy="68" r="3" opacity=".8"/>
+    <circle cx="47" cy="68" r="3" opacity=".45"/>
+    <circle cx="59" cy="68" r="3" opacity=".2"/>
+    <path d="M910 174h28l-8-8m8 8-8 8" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+  </g>
+</svg>
